@@ -17,6 +17,7 @@ Use the **Split Multiple Values** action to split the output from a checkbox gro
 
 Version | Installation Links
 ------- | ------------------
+v1.1.0  | [Production][6], [Sandbox][7]
 v1.0.0  | [Production][4], [Sandbox][5]
 
 ## Technical support
@@ -26,3 +27,5 @@ Technical support for this app is available through [Tier 9][3] by Justice Natio
 [3]: https://tier9.justicenation.org/
 [4]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkTiQAK
 [5]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkTiQAK
+[6]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoNQAS
+[7]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoNQAS
