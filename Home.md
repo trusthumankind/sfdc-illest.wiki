@@ -27,5 +27,5 @@ Technical support for this app is available through [Tier 9][3] by Justice Natio
 [3]: https://tier9.justicenation.org/
 [4]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkTiQAK
 [5]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkTiQAK
-[6]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoNQAS
-[7]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoNQAS
+[6]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoSQAS
+[7]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t2E000003DkoSQAS
